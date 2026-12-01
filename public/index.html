@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jeff Ventures — Videos</title>
+<meta name="description" content="Curated video gallery from Jeff Ventures (@jeffventures25 on YouTube): ski and powder days, Disney parks, Universal and Six Flags, travel, concerts, water sports, animals and nature, and archival footage." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231e40af'/><polygon points='26,16 50,32 26,48' fill='%23ffffff'/></svg>" />
+<meta name="theme-color" content="#1e40af" />
+<style>
+  :root{
+    --bg:#0b1526; --bg2:#0e1d33; --card:#13233c; --card2:#16294a; --line:#22395c;
+    --ink:#e8f1f8; --ink2:#aebdd0; --ink3:#7e93ab;
+    --green:#34c77b; --blue:#7cc4ff; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:var(--blue)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 16px 48px}
+  header{padding:28px 0 8px}
+  h1{margin:0;font-size:30px;letter-spacing:-.02em}
+  h1 span{color:var(--blue)}
+  .sub{color:var(--ink2);margin:6px 0 0;font-size:15px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font-size:13px;color:var(--ink3)}
+  .pill{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:5px 11px;color:var(--ink2)}
+  .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+  .search{flex:1 1 220px;display:flex}
+  .search input{flex:1;background:var(--card);color:var(--ink);border:1px solid var(--line);
+    border-radius:999px;padding:9px 16px;font-size:14px;outline:none;width:100%}
+  .search input:focus{border-color:var(--blue)}
+  .search input::placeholder{color:var(--ink3)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{background:var(--card);color:var(--ink2);border:1px solid var(--line);
+    border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer}
+  .chip:hover{background:var(--card2)}
+  .chip.active{background:var(--blue);color:#0b1526;border-color:var(--blue)}
+  .count-line{font-size:13px;color:var(--ink3);margin:16px 0 0}
+  section{margin-top:30px}
+  h2{font-size:19px;margin:0 0 4px;letter-spacing:-.01em}
+  .sec-sub{color:var(--ink2);font-size:14px;margin:0 0 14px}
+  .sec-sub a{font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .vcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;text-decoration:none;color:var(--ink)}
+  .vcard:hover{border-color:var(--blue)}
+  .vcard img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--bg2)}
+  .vcard .t{padding:10px 12px 12px}
+  .vcard h3{margin:0;font-size:14.5px;font-weight:600;line-height:1.35}
+  .vcard .tag{display:block;margin-top:5px;font-size:12px;color:var(--ink3)}
+  .empty{color:var(--ink2);font-size:15px;margin:28px 0}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}
+  @media (max-width:560px){ h1{font-size:25px} .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>&#127916; Jeff Ventures <span>Videos</span></h1>
+    <p class="sub">The best of <a href="https://www.youtube.com/@jeffventures25" target="_blank" rel="noopener">@jeffventures25</a> — ski days, theme parks, travel, concerts, and more. Click any video to watch it on YouTube.</p>
+    <div class="meta">
+      <span class="pill"><span class="dot"></span><span id="total-pill">Loading…</span></span>
+      <span class="pill">9 playlists</span>
+      <span class="pill">Updated Dec 1, 2026</span>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search videos… (e.g. Palisades, Disney, Sphere)" aria-label="Search videos" />
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <p class="count-line" id="count-line"></p>
+
+  <main id="gallery"></main>
+
+  <footer>
+    Video list taken from the channel's public playlists on Dec 1, 2026. Titles are the
+    channel's own titles. Thumbnails are served by YouTube. Videos open on youtube.com —
+    nothing plays or is tracked here.
+  </footer>
+</div>
+
+<script id="video-data" type="application/json">[{"name": "Ski & Powder Days", "key": "ski", "playlistId": "PLUdSlR2SHg6w", "playlistUrl": "https://www.youtube.com/playlist?list=PLUdSlR2SHg6w", "videos": [{"id": "cp9rexnrWeg", "title": "Night Skiing at Brighton, Utah"}, {"id": "rYLdx7vJw0s", "title": "Ski Lessons 2024"}, {"id": "rcrvOYmFZc8", "title": "Can't Wait for Ski Season — 2026 Ski Run"}, {"id": "Nt2IybUXYZs", "title": "Skiing at Revelstoke"}, {"id": "TisAsi2nfNo", "title": "Japan Powder Snowboarding"}, {"id": "qRSTsqh9-Ms", "title": "Skiers Toasting at Northstar Tahoe"}, {"id": "hASmc0dpBJI", "title": "Japow Powder Skiing in Japan"}, {"id": "ZZwVpwb69Y8", "title": "Following a Skier Through Powder Trees"}, {"id": "IHUq3SxvSAo", "title": "Fun Ski Run in Shiga Kogen, Japan"}, {"id": "2ko4q0BvyiM", "title": "Pond Skim at Palisades 2023"}, {"id": "sSWi9E2eymk", "title": "Heavenly Powder Skiing Between the Trees"}, {"id": "0xJviVqxxO8", "title": "Pond Skim Crowd at Palisades 2023"}, {"id": "kmNnHu4yhGs", "title": "Skiing Down Gunbarrel at Heavenly"}, {"id": "eDACQKerPGY", "title": "Skiing Through the Trees at Heavenly"}, {"id": "Ffcbx9WZn1I", "title": "Double Black Diamond Powder Run"}, {"id": "wPcdb_ClUmA", "title": "Skier Down in the Powder"}, {"id": "c1BOML52Gq0", "title": "Cruising Through Heavenly Powder"}, {"id": "CllP29NjET0", "title": "Ski Run at Palisades Tahoe"}, {"id": "5dW9MWHIvoQ", "title": "Amazing Ski Run at Kiroro Resort, Japan"}, {"id": "cs382Tex0tg", "title": "Last Run on Alta Closing Day 2025"}, {"id": "bEPie3o0oy4", "title": "Palisades Snowboarding Jumps"}, {"id": "4PnBn9j8Pa4", "title": "Skiing Siberia at Palisades Tahoe"}, {"id": "dLGkMBUC9Sw", "title": "Upside Down Ski Run"}, {"id": "Pj3FFvb3dz0", "title": "Strawberry Fields Ski Run at Snowbasin"}, {"id": "Ib_6JdXnXGk", "title": "Shimmy Down a Ski Chute"}, {"id": "ACBwtY69764", "title": "Silverado Ski Run at Palisades"}, {"id": "bP2yNUlD85w", "title": "Fun Ski Run at Siberia, Palisades Tahoe"}, {"id": "vJ4ikQHMpi8", "title": "Funitel Lines After Palisades Storm"}, {"id": "3DmTQ3NEuiQ", "title": "Palisades Pond Skim 2022"}, {"id": "gIdUkxkJGVo", "title": "Double Black Diamond Ski Run"}, {"id": "3eQUukJdbeo", "title": "Skiing Down Silverado Gates at Palisades"}, {"id": "1y6iBH0T2jc", "title": "Half Pipe at Mammoth Mountain"}, {"id": "0g36Evf2O_M", "title": "Powder Ski Run Through the Trees"}, {"id": "Z8L2PliXKSQ", "title": "Skiing at Northstar"}]}, {"name": "Disney Parks", "key": "disney", "playlistId": "PLATUo9f96Bm0", "playlistUrl": "https://www.youtube.com/playlist?list=PLATUo9f96Bm0", "videos": [{"id": "UkIe0-4I66c", "title": "Tokyo Disneyland at Night — The Park After Dark"}, {"id": "2piEthYpLSQ", "title": "Baymax Ride at Tokyo Disneyland 2026"}, {"id": "qIrJhHWQILQ", "title": "Baymax Ride at Tokyo Disneyland 2026"}, {"id": "86tKkjNUM5k", "title": "Pooh's Hunny Hunt Ride at Tokyo Disneyland"}, {"id": "XjZ9RIv-Law", "title": "It's a Small World Ride at Tokyo Disneyland"}, {"id": "9gBU5qodr0A", "title": "Star Wars Ride Ending at Disneyland"}, {"id": "cAC-TpYlHdk", "title": "Rise of the Resistance Queue Walkthrough at Disneyland"}, {"id": "kB_BHEzMjEo", "title": "Star Wars Ride at Disneyland"}, {"id": "eAL7-y77u0Y", "title": "Star Wars: Galaxy's Edge at Night at Disneyland"}, {"id": "8OiYQhx9k7A", "title": "First Time on Rise of the Resistance at Disneyland"}, {"id": "pbi_7bm6r6c", "title": "Monsters, Inc. Ride at Disney California Adventure"}, {"id": "j7R2bTN2HyE", "title": "Indiana Jones Adventure Ride at Disneyland"}, {"id": "B5YlF9ugWbc", "title": "Rise of the Resistance Ride-Through at Disneyland"}, {"id": "vy8Vhk6RMhw", "title": "Avatar Flight of Passage at Animal Kingdom"}, {"id": "mYyW3keTe2o", "title": "Remy's Ratatouille Adventure Ride at EPCOT"}, {"id": "KdjmXdDrBTE", "title": "EPCOT Fireworks at Disney World"}, {"id": "PoXdtmG272M", "title": "Pirates of the Caribbean at Disney World 2026"}, {"id": "IIIym6XPF30", "title": "Haunted Mansion at Disney World 2026"}, {"id": "zQGnPNuy-P8", "title": "Sheltering From a Rainstorm at Disney World"}, {"id": "eTI-TYFHG6Q", "title": "Magic Kingdom Night Parade at Disney World"}, {"id": "sJI536hJAQo", "title": "Disney World Magic Kingdom Fireworks 2026"}, {"id": "I4D65J8yhXI", "title": "Luigi's Rollickin' Roadsters at Disney California Adventure"}, {"id": "hgeds6n8-jU", "title": "Luigi's Rollickin' Roadsters at DCA"}, {"id": "fDYLhGhzUlk", "title": "Radiator Springs Racers POV at Disney California Adventure"}, {"id": "PFwa_92qCt8", "title": "Sinbad's Giant Roc Bird at Tokyo DisneySea"}, {"id": "Antf3lk-r1o", "title": "DisneySea Transit Steamer Line Ride"}, {"id": "gfu_H-xZOsE", "title": "DisneySea Electric Railway Train Ride"}, {"id": "OrOuOuVzZW0", "title": "Riding at Tokyo DisneySea"}, {"id": "f0UkVUioicg", "title": "Sinbad's Storybook Voyage at Tokyo DisneySea"}, {"id": "tWx2tpqgD5M", "title": "DisneySea Electric Railway Scenic Ride"}, {"id": "Y3B3ac_Tzr0", "title": "Tokyo DisneySea End-of-Day Show"}]}, {"name": "Universal, Epic Universe & Six Flags", "key": "universal", "playlistId": "PLZIkeb6w1UlI", "playlistUrl": "https://www.youtube.com/playlist?list=PLZIkeb6w1UlI", "videos": [{"id": "H2LRLVNQplQ", "title": "Six Flags WinterFest Night"}, {"id": "otPBFKEzA5s", "title": "Western Town Set at Universal Studios Hollywood"}, {"id": "ZT3XVnCXMNo", "title": "White Owl at Universal Orlando"}, {"id": "31w6OrYFG24", "title": "Gringotts Bank at Universal Orlando"}, {"id": "y5ud9DmxgkA", "title": "Captain America at Universal Orlando"}, {"id": "11wEufEBP7Y", "title": "Marvel Parade at Universal Orlando"}, {"id": "BnNNx-eua6Y", "title": "Strolling Through Universal Orlando"}, {"id": "IO19-4O99F4", "title": "Cartoon Land at Universal Studios Orlando"}, {"id": "6xIyUye-FC0", "title": "Walking Through Universal Studios Orlando"}, {"id": "bz5_AD7s0gs", "title": "How to Train Your Dragon Show at Epic Universe"}, {"id": "tjL113xoXuk", "title": "Dragon Puppet Show at Epic Universe"}, {"id": "NSU2ZUxV6lw", "title": "Dragon in Flight at Epic Universe"}, {"id": "DhhmuXX-C1M", "title": "Six flags discovery kingdom"}]}, {"name": "Travel & City Adventures", "key": "travel", "playlistId": "PLdnoFesxx-z4", "playlistUrl": "https://www.youtube.com/playlist?list=PLdnoFesxx-z4", "videos": [{"id": "LrjCGgo-2ew", "title": "Concorde at the Intrepid Museum in NYC"}, {"id": "yyWG42ZgSfw", "title": "Ghostbusters Car at NYC Halloween Parade"}, {"id": "r8HfLVG787c", "title": "Watching the NYC Halloween Parade"}, {"id": "BU7Y2x17wEA", "title": "NYC Halloween Parade Crowd"}, {"id": "DcxQgkTewT8", "title": "Marching Band at NYC Halloween Parade"}, {"id": "JDxbNQp8Gas", "title": "Giant Clown at NYC Halloween Parade"}, {"id": "4zJTeUGrs5Y", "title": "NYC Halloween Parade at Night"}, {"id": "zDVPESCXbF8", "title": "Times Square Night Walk in NYC"}, {"id": "SoIAefSqZs0", "title": "Colorful Statue at a San Francisco Museum"}, {"id": "1gSMGw38g28", "title": "Inside a San Francisco Cable Car"}, {"id": "BeeQT_IRpl0", "title": "Taiwan High Speed Rail at the Platform"}, {"id": "FZxwm8fS-NA", "title": "Alishan Mountain Lodge in Taiwan"}, {"id": "9Nr93E3XEIs", "title": "Alishan Forest Railway Train"}, {"id": "W8dMQjv55dw", "title": "Night Market Food Stall in Taichung"}, {"id": "tYeOhmhDLVk", "title": "Taichung Night Market Food Vendor"}, {"id": "3fEz9Ut5VIM", "title": "Walking Through Taichung Night Market"}, {"id": "hgm9hYFmiZ8", "title": "Animal Diorama at Chimei Museum"}, {"id": "wAF5pNrpq08", "title": "Model Train Diorama at Taipei Railroad Museum"}, {"id": "hOmC5cHgYfU", "title": "Inside Taipei's Railway Museum"}, {"id": "e9xuFCKKZGU", "title": "Grand Hyatt Taipei Hotel Room"}, {"id": "IXLXpyZy_Zo", "title": "Niagara Falls Cruise"}, {"id": "d-xANXv0h9I", "title": "Niagara Falls From the Water"}, {"id": "HdMPmbVvG-Q", "title": "The Edge Observation Deck in NYC"}, {"id": "P6ndgML4P5c", "title": "Chile Coast Tour"}, {"id": "tk8PmFoEGps", "title": "Warner Bros. Harry Potter Studio Tour Tokyo"}, {"id": "pxrA8J0-CRE", "title": "Caesars Palace Las Vegas"}, {"id": "oJTissS1M4Q", "title": "Crown Fountain in Chicago"}, {"id": "ehvEg7sWg90", "title": "July 4, 2026 in Las Vegas"}, {"id": "ZnaKuFoPdD8", "title": "Slotzilla Las Vegas July 2026"}, {"id": "AJwtrZd8IfM", "title": "Japan 7-11 smoothie amazing"}, {"id": "S0_uBvmhaTM", "title": "Beautiful Yosemite Drive, Oct 2025"}, {"id": "nw5v870s9ho", "title": "Climbing a glacier in Alaska"}, {"id": "XjNt6XXtelY", "title": "Flying Out of Las Vegas"}, {"id": "vQGSPqcUiTI", "title": "Sapporo Clock Tower Ringing 2024"}, {"id": "kN0kOKjXY7s", "title": "Top of the Empire State Building"}, {"id": "pyIo4XpxMMs", "title": "Denali Fire in Alaska"}, {"id": "0DlL5VLTy70", "title": "Alaska Cruise Ice Field at Seward"}, {"id": "DSj3rDsEIwk", "title": "Lower Yosemite Falls 2023"}, {"id": "Vcg8UuiQoDY", "title": "Cruising the Roads at Mammoth"}, {"id": "tVTVj7TzDwc", "title": "Beautiful Fall Colors in Mammoth"}, {"id": "jFyK_qfO5WI", "title": "Steaming Pool at Lassen Volcano"}, {"id": "CIrMqpGmG-k", "title": "Street Performer Balancing Act in Osaka"}, {"id": "RNFacabkdhE", "title": "Inside a Curry Village Tent in Yosemite"}, {"id": "8SdQkTUGuzU", "title": "Shibuya Crossing in Tokyo, 2023"}, {"id": "7O8CRxcYvxI", "title": "Sapporo Snow Festival Ice Sculpture Making"}, {"id": "Eejl3ja4uJQ", "title": "Bingsu Shaved Ice Dessert at Lotte World"}, {"id": "n6IgIoAWn-A", "title": "Tower of London 2019"}, {"id": "QeIjDGGSORQ", "title": "Whale Watching on an Alaska Cruise"}, {"id": "YbZkWSCQU1Q", "title": "Yummy Korean street food"}, {"id": "sHi0i_jyr4A", "title": "Ziplining in Alaska"}, {"id": "JUCN7IQdrGg", "title": "JAL Airbus A350 Landing in Sapporo"}, {"id": "XOdXTB8D9uI", "title": "New Year's 2025 in Calgary, Canada"}, {"id": "YqI2TNT46CY", "title": "Sea Cave on the Big Island, Hawaii"}, {"id": "ZG8pVtwXHrk", "title": "Sapporo Snow Festival 2025"}, {"id": "llXdDC_xwGI", "title": "Slicing Kobe Beef"}]}, {"name": "Concerts & Live Shows", "key": "concerts", "playlistId": "PLT2N6bWNZtJc", "playlistUrl": "https://www.youtube.com/playlist?list=PLT2N6bWNZtJc", "videos": [{"id": "hxitesLJBFQ", "title": "Hadestown on Broadway"}, {"id": "IWzmoQB2-h8", "title": "Hadestown Musicians on Broadway"}, {"id": "0-UuKDPIbPg", "title": "Hamilton Cast Bow on Broadway"}, {"id": "cNzDAbhijZo", "title": "The Lion King on Broadway"}, {"id": "cmtKVtJqXSY", "title": "Kelly Clarkson Concert in Las Vegas"}, {"id": "KQ6bLcyLJhg", "title": "Kelly Clarkson Live on Stage in Vegas"}, {"id": "_XOqbvysQ0M", "title": "Mad Apple Variety Show in Las Vegas"}, {"id": "SFhfFAPdW4Q", "title": "Absinthe Dancer at Caesars Palace"}, {"id": "ZVYxdJ6zxUo", "title": "Awakening Finale at Wynn Las Vegas"}, {"id": "29eSr2xrrqw", "title": "Awakening Show at Wynn Las Vegas"}, {"id": "TLTdWvCC4_U", "title": "Dallas Medieval Tournament"}, {"id": "rj7V8WNmLFc", "title": "Medieval Times Knight on Horseback in Dallas"}, {"id": "eP2p7ObIrVA", "title": "Medieval Times Show in Dallas"}, {"id": "X2xUAwlGvpI", "title": "The Sphere in Las Vegas at Night"}, {"id": "WCAdvmvoVBw", "title": "Awakening Show in Las Vegas"}, {"id": "J7mkhx01gk0", "title": "Omnia Nightclub Crowd for Steve Aoki, July 2026"}, {"id": "QUQvWEiDTKg", "title": "Steve Aoki at Omnia Nightclub — July 2026"}, {"id": "UOdh2iKw5hY", "title": "Omnia Nightclub Chandelier Drop — July 2026"}, {"id": "7RIehONroRs", "title": "Absinthe Show in Las Vegas"}, {"id": "TqAMfxYcXmI", "title": "Absinthe Aerial Act in Las Vegas"}, {"id": "W6ACkl0We9Y", "title": "Awakening Stage Show at Wynn Las Vegas"}, {"id": "XeMCReY7o9I", "title": "Mad Apple Show in Las Vegas"}, {"id": "EHBwSvtYWKU", "title": "The Wizard of Oz at the Sphere in Las Vegas"}, {"id": "AVCGC3bTzAg", "title": "Weird Al — Amish Paradise Live"}, {"id": "1ekxgsSfJlk", "title": "Weird Al 2025!"}, {"id": "rCD-5XK8jV0", "title": "Weird Al 2025!"}, {"id": "IhB8m001rCw", "title": "Weird Al Live — August 2025 Concert"}, {"id": "5GZSBKmM_2U", "title": "Puddles Pity Party — Weird Al Live"}, {"id": "gm1ESNu2rIo", "title": "Fire Show Busking in South Korea"}, {"id": "EY_xPAr6xdc", "title": "Girl Group Trainees Busking in Korea"}, {"id": "gp3fGvtgwxE", "title": "Hins Cheung Concert in Las Vegas"}, {"id": "PVpYoZmdW_0", "title": "Performance at Palisades Park in LA, 2022"}, {"id": "_jElhKRBOg8", "title": "Mayday Concert 2025 in Las Vegas"}]}, {"name": "Backstreet Boys at the Sphere", "key": "bsb", "playlistId": "PLIpcotmEB1Yk", "playlistUrl": "https://www.youtube.com/playlist?list=PLIpcotmEB1Yk", "videos": [{"id": "WKrNM9gDDgk", "title": "Backstreet Boys on Stage at the Sphere"}, {"id": "NWDRv3o42xQ", "title": "Backstreet Boys Concert at the Sphere in Las Vegas"}, {"id": "AeSnAopmWOY", "title": "Backstreet Boys Sphere Highway Visuals"}, {"id": "2e8k9PM9qpQ", "title": "Backstreet Boys on the Sphere Screen"}, {"id": "9QzLKbz9zuo", "title": "Backstreet Boys Sphere Out of Trust Visual"}, {"id": "SbGFxpgLaZQ", "title": "Backstreet Boys Sphere Interior Screen"}, {"id": "kh06Zrto4QA", "title": "As Long as You Love Me — Backstreet Boys at the Sphere"}, {"id": "Mbz_q9dzHsQ", "title": "Backstreet Boys Live on the Sphere Stage"}, {"id": "0SeKxkNWVDE", "title": "Backstreet Boys Sphere Screen Visuals"}, {"id": "XfmI3kHESPE", "title": "Backstreet Boys Sphere Sunset Visuals"}, {"id": "Sh80dP7CzNw", "title": "Everybody — Backstreet Boys at the Sphere, Aug 2026"}]}, {"name": "Water Sports", "key": "water", "playlistId": "PLGTo5_2sUZ5A", "playlistUrl": "https://www.youtube.com/playlist?list=PLGTo5_2sUZ5A", "videos": [{"id": "4JwCVmsL6I0", "title": "Wakeboarding Ben"}, {"id": "bgZLVIaYIyg", "title": "Wakeboarding Mario"}, {"id": "7zAeWSz2tCg", "title": "Wakesurfing Matt"}, {"id": "a8xzxIOKX88", "title": "Wakesurfing Behind the Boat"}, {"id": "tQctF9fp484", "title": "Wakesurfing Day on the Lake"}, {"id": "XvwVjUbb844", "title": "Wakesurfing on the Lake"}, {"id": "xyJU49mvec8", "title": "Wakeboarding Tricks on the Lake"}, {"id": "aYE1RIMVSPk", "title": "Wakeboarding Tricks Behind the Boat"}, {"id": "UBkCsY63UMQ", "title": "Wakeboarding Tricks on Open Water"}, {"id": "2kn5OTByHT4", "title": "Natural Water Slide in Puerto Rico"}, {"id": "BUjojirHGfI", "title": "Wake surf fail 1"}, {"id": "GWb_TdaHnaM", "title": "Wake Surfing on the Lake"}, {"id": "ekL36sH2760", "title": "First Successful Wake Surf — Aug 24, 2025"}, {"id": "iHtr_IqjYDo", "title": "Kayaking in Alaska on July 4, 2025"}, {"id": "BQhtGqh3njg", "title": "Kayaking a Glacier Lake in Alaska"}, {"id": "wusz_-4Wsrw", "title": "Kayak views in Alaska glacier field"}, {"id": "LFy7gcpk2DI", "title": "Kayak Run"}, {"id": "fXO9GZEn51k", "title": "Alaska glacier kayak adventure"}]}, {"name": "Animals & Nature", "key": "animals", "playlistId": "PLcztVd1gFIU8", "playlistUrl": "https://www.youtube.com/playlist?list=PLcztVd1gFIU8", "videos": [{"id": "qem78HNdJMA", "title": "Red Frog at California Academy of Sciences"}, {"id": "Z02Njl4q0dE", "title": "Out of Sight Exhibit at California Academy"}, {"id": "PNxpdTCZeoc", "title": "Black and Yellow Frog at California Academy of Sciences"}, {"id": "SNZRbdusoHs", "title": "Monkey on the Jiaoshi Waterfall Hike"}, {"id": "QpFGQpymzYs", "title": "Monkey on the Trail at Jiaoshi Waterfall"}, {"id": "nz2MkAR3Vcs", "title": "Fish Nibbling Feet Up Close in Taiwan"}, {"id": "i2cAyxcANxY", "title": "Fish Spa Nibbling Feet in Taiwan"}, {"id": "IRe9TUgyMeE", "title": "Water Buffalo by the River in Hualien"}, {"id": "xu4D61Zd87o", "title": "Touching a Stingray at Ripley's Aquarium Toronto"}, {"id": "8Z7_2vJ-bEs", "title": "Touching a Stingray at Ripley's Aquarium"}, {"id": "pfWozSag3HU", "title": "Sea Lion Show at Georgia Aquarium Atlanta"}, {"id": "4SZoyALYvDE", "title": "Manta Ray in Kona, Hawaii"}, {"id": "gJMqgZjwwt8", "title": "Alaska Whale Watching Tour 2024"}, {"id": "QeIjDGGSORQ", "title": "Whale Watching on an Alaska Cruise"}, {"id": "hkdi-WQbbNM", "title": "Cute Bears in Oregon Zoo"}]}, {"name": "Archival Footage", "key": "archival", "playlistId": "PLcILlw1-yqwg", "playlistUrl": "https://www.youtube.com/playlist?list=PLcILlw1-yqwg", "videos": [{"id": "aauarl9wpr4", "title": "1991 Total Solar Eclipse — Eclipse of the Century"}, {"id": "uriaTnopptk", "title": "1989 French Open Final: Chang vs Edberg (Full Match)"}, {"id": "0raLNe1tvOA", "title": "KNTV: Gulf War Outbreak Coverage, Jan 17, 1991"}]}]</script>
+<script>
+(function () {
+  var GROUPS = JSON.parse(document.getElementById('video-data').textContent);
+  var TOTAL = GROUPS.reduce(function (n, g) { return n + g.videos.length; }, 0);
+  var gallery = document.getElementById('gallery');
+  var chipsEl = document.getElementById('chips');
+  var qEl = document.getElementById('q');
+  var countEl = document.getElementById('count-line');
+  var activeGroup = 'all';
+
+  document.getElementById('total-pill').textContent = TOTAL + ' videos';
+
+  // Build chips: All + one per playlist.
+  function makeChip(key, label) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip' + (key === 'all' ? ' active' : '');
+    b.textContent = label;
+    b.dataset.group = key;
+    b.addEventListener('click', function () {
+      activeGroup = key;
+      chipsEl.querySelectorAll('.chip').forEach(function (c) {
+        c.classList.toggle('active', c.dataset.group === key);
+      });
+      applyFilter();
+    });
+    return b;
+  }
+  chipsEl.appendChild(makeChip('all', 'All (' + TOTAL + ')'));
+  GROUPS.forEach(function (g) {
+    chipsEl.appendChild(makeChip(g.key, g.name + ' (' + g.videos.length + ')'));
+  });
+
+  // Build the gallery: one section per playlist, one card per video.
+  GROUPS.forEach(function (g) {
+    var sec = document.createElement('section');
+    sec.dataset.group = g.key;
+    var h = document.createElement('h2');
+    h.textContent = g.name;
+    var sub = document.createElement('p');
+    sub.className = 'sec-sub';
+    sub.appendChild(document.createTextNode(g.videos.length + ' videos · '));
+    var pl = document.createElement('a');
+    pl.href = g.playlistUrl;
+    pl.target = '_blank';
+    pl.rel = 'noopener';
+    pl.textContent = 'Watch the playlist on YouTube \u2197';
+    sub.appendChild(pl);
+    var grid = document.createElement('div');
+    grid.className = 'grid';
+    g.videos.forEach(function (v) {
+      var a = document.createElement('a');
+      a.className = 'vcard';
+      a.href = 'https://www.youtube.com/watch?v=' + v.id;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.dataset.title = v.title.toLowerCase();
+      a.dataset.group = g.key;
+      var img = document.createElement('img');
+      img.src = 'https://i.ytimg.com/vi/' + v.id + '/mqdefault.jpg';
+      img.alt = '';
+      img.loading = 'lazy';
+      var t = document.createElement('div');
+      t.className = 't';
+      var h3 = document.createElement('h3');
+      h3.textContent = v.title;
+      var tag = document.createElement('span');
+      tag.className = 'tag';
+      tag.textContent = g.name + ' · YouTube \u2197';
+      t.appendChild(h3);
+      t.appendChild(tag);
+      a.appendChild(img);
+      a.appendChild(t);
+      grid.appendChild(a);
+    });
+    sec.appendChild(h);
+    sec.appendChild(sub);
+    sec.appendChild(grid);
+    gallery.appendChild(sec);
+  });
+
+  var empty = document.createElement('p');
+  empty.className = 'empty';
+  empty.id = 'empty-msg';
+  empty.textContent = 'No videos match that search. Try a different word, or clear the search box.';
+  empty.style.display = 'none';
+  gallery.appendChild(empty);
+
+  function applyFilter() {
+    var q = qEl.value.trim().toLowerCase();
+    var shown = 0;
+    gallery.querySelectorAll('.vcard').forEach(function (card) {
+      var okGroup = activeGroup === 'all' || card.dataset.group === activeGroup;
+      var okQuery = !q || card.dataset.title.indexOf(q) !== -1;
+      var show = okGroup && okQuery;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    gallery.querySelectorAll('section').forEach(function (sec) {
+      var anyVisible = false;
+      sec.querySelectorAll('.vcard').forEach(function (card) {
+        if (card.style.display !== 'none') anyVisible = true;
+      });
+      sec.style.display = anyVisible ? '' : 'none';
+    });
+    empty.style.display = shown === 0 ? '' : 'none';
+    countEl.textContent = shown === TOTAL
+      ? 'Showing all ' + TOTAL + ' videos across 9 playlists.'
+      : 'Showing ' + shown + ' of ' + TOTAL + ' videos' +
+        (activeGroup !== 'all' ? ' in ' + GROUPS.find(function (g) { return g.key === activeGroup; }).name : '') +
+        (q ? ' matching \u201c' + qEl.value.trim() + '\u201d' : '') + '.';
+  }
+
+  qEl.addEventListener('input', applyFilter);
+  applyFilter();
+})();
+</script>
+</body>
+</html>

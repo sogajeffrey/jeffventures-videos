@@ -1,0 +1,28 @@
+# videos.jeffventures.org — Cloudflare Worker
+#
+# Deploy with Wrangler (free tier). See README.md for the full guide.
+#   npx wrangler deploy
+
+name = "jeffventures-videos"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Serve ./public (index.html) as static assets.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Custom domain — add this AFTER the first deploy, or add the domain in the
+# Cloudflare dashboard (Workers & Pages → jeffventures-videos → Settings →
+# Domains → Add custom domain → videos.jeffventures.org).
+# Uncomment to manage the route from wrangler instead:
+# [[routes]]
+# pattern = "videos.jeffventures.org"
+# custom_domain = true
+
+# Workers Logs — invocation logs, console output, and uncaught exceptions
+# land in the Cloudflare dashboard (Workers & Pages → jeffventures-videos →
+# Observability). head_sampling_rate = 1 logs 100% of requests.
+[observability]
+enabled = true
+head_sampling_rate = 1
