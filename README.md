@@ -16,27 +16,31 @@ Hosted entirely on the **Cloudflare Workers free tier** — no server, no keys,
 no paid services. The page is static; all video data is embedded in
 `public/index.html`.
 
-## What's on the page (Dec 1, 2026)
+## What's on the page (Dec 3, 2026)
 
 | Playlist | Videos |
 |---|---|
 | Ski & Powder Days | 34 |
 | Disney Parks | 31 |
 | Universal, Epic Universe & Six Flags | 13 |
-| Travel & City Adventures | 55 |
+| Travel & City Adventures | 83 |
 | Concerts & Live Shows | 33 |
 | Backstreet Boys at the Sphere | 11 |
 | Water Sports | 18 |
 | Animals & Nature | 15 |
 | Archival Footage | 3 |
-| **Total** | **213** |
+| **Total** | **241** |
 
 ## How the video list was built
 
 The list was verified live against the channel's public playlist pages on
 Dec 1, 2026 — every video ID on the page comes from the playlist itself, and
 every title is the channel's own title (from the retitle work in
-`~/workspace/youtube/`, spot-checked against YouTube's oEmbed endpoint).
+`~/workspace/youtube/`, spot-checked against YouTube's oEmbed endpoint). The
+28 Hawai'i videos (Old Lahaina Lu'au, Dec 2, 2026) were added Dec 3, 2026,
+verified live against the "Hawaii 2026" playlist the same day; they sit in
+Travel & City Adventures per Jeff's pick, even though they live in the
+"Hawaii 2026" playlist on YouTube, not the Travel playlist.
 
 Things worth knowing when updating it:
 
@@ -110,7 +114,7 @@ icon should show a valid certificate — Cloudflare issues it automatically.
 
 ### 4. Verify
 
-- Page loads and shows "213 videos" in the header pill.
+- Page loads and shows "241 videos" in the header pill.
 - All 9 playlist chips are present with counts; clicking one filters the grid.
 - Typing in the search box filters by title.
 - A thumbnail loads and its link opens the right video on YouTube.
