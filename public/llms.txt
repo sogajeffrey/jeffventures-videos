@@ -1,0 +1,59 @@
+# JeffVentures — Videos
+
+> The video hub of JeffVentures: a searchable gallery of Jeff Su's travel,
+> ski, theme-park, concert, and adventure videos from his YouTube channel
+> @jeffventures25. The site is a single page; every video links out to
+> YouTube to watch, and thumbnails are served by YouTube. Nothing plays
+> or is tracked on this site.
+
+- Site: https://videos.jeffventures.org/
+- YouTube channel: https://www.youtube.com/@jeffventures25
+- Content: 241 videos across 9 playlists (last updated Dec 3, 2026),
+  with on-page search and per-playlist filters.
+
+## Sections (playlists)
+
+- Ski & Powder Days (34 videos): powder runs at Palisades Tahoe, Heavenly,
+  Northstar, Brighton, Alta, Revelstoke, and Japan (Shiga Kogen, Kiroro),
+  plus pond skims and closing-day runs.
+  Playlist: https://www.youtube.com/playlist?list=PLUdSlR2SHg6w
+- Disney Parks (31 videos): ride-throughs and shows at Disneyland,
+  Disney California Adventure, Walt Disney World, Tokyo Disneyland,
+  and Tokyo DisneySea.
+  Playlist: https://www.youtube.com/playlist?list=PLATUo9f96Bm0
+- Universal, Epic Universe & Six Flags (13 videos): Universal Orlando
+  and Hollywood, Epic Universe, and Six Flags Discovery Kingdom WinterFest.
+  Playlist: https://www.youtube.com/playlist?list=PLZIkeb6w1UlI
+- Travel & City Adventures (83 videos): city walks and attractions in
+  NYC, San Francisco, Chicago, Las Vegas, Taiwan, Japan, and Alaska,
+  including 28 videos from the Old Lahaina Lu'au in Maui (Dec 2026).
+  Playlist: https://www.youtube.com/playlist?list=PLdnoFesxx-z4
+- Concerts & Live Shows (33 videos): Broadway (Hadestown, Hamilton,
+  The Lion King), Las Vegas shows and concerts (Kelly Clarkson,
+  Weird Al, Steve Aoki, Awakening, Absinthe), and the Sphere.
+  Playlist: https://www.youtube.com/playlist?list=PLT2N6bWNZtJc
+- Backstreet Boys at the Sphere (11 videos): the Backstreet Boys
+  residency at the Sphere in Las Vegas, Aug 2026.
+  Playlist: https://www.youtube.com/playlist?list=PLIpcotmEB1Yk
+- Water Sports (18 videos): wakeboarding, wakesurfing, and kayaking
+  (including Alaska glacier kayaking).
+  Playlist: https://www.youtube.com/playlist?list=PLGTo5_2sUZ5A
+- Animals & Nature (15 videos): aquariums, whale watching, monkeys,
+  stingrays, and zoo animals.
+  Playlist: https://www.youtube.com/playlist?list=PLcztVd1gFIU8
+- Archival Footage (3 videos): 1991 total solar eclipse, the 1989
+  French Open final (Chang vs. Edberg), and KNTV Gulf War coverage, 1991.
+  Playlist: https://www.youtube.com/playlist?list=PLcILlw1-yqwg
+
+## Related JeffVentures sites
+
+- JeffVentures home: https://jeffventures.org/
+- Shows: https://shows.jeffventures.org/
+- Parks: https://parks.jeffventures.org/
+- JeffEats (food): https://jeffeats.jeffventures.org/
+- Ski conditions — Tahoe: https://tahoe.jeffventures.org/
+- Ski conditions — Utah: https://utah.jeffventures.org/
+- Ski conditions — Colorado: https://colorado.jeffventures.org/
+- Ski conditions — Canada: https://canada.jeffventures.org/
+- Ski conditions — Japan: https://japan.jeffventures.org/
+- Ski conditions — Ice Coast: https://icecoast.jeffventures.org/
