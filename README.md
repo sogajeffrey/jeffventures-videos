@@ -151,3 +151,7 @@ check `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&f
 - **`wrangler deploy` fails on the assets binding**: make sure your wrangler
   is recent (`npx wrangler --version`, want 3.x+). `npm i -g wrangler` to
   upgrade.
+
+## Support
+
+[☕ Buy me a coffee](https://buymeacoffee.com/jeffventures)
