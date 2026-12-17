@@ -20,7 +20,7 @@ no paid services. The page is static; all video data is embedded in
 
 | Playlist | Videos |
 |---|---|
-| Ski & Powder Days | 34 |
+| Ski & Powder Days | 37 |
 | Disney Parks | 31 |
 | Universal, Epic Universe & Six Flags | 13 |
 | Travel & City Adventures | 83 |
@@ -29,7 +29,7 @@ no paid services. The page is static; all video data is embedded in
 | Water Sports | 18 |
 | Animals & Nature | 15 |
 | Archival Footage | 3 |
-| **Total** | **241** |
+| **Total** | **244** |
 
 ## How the video list was built
 
@@ -114,7 +114,7 @@ icon should show a valid certificate — Cloudflare issues it automatically.
 
 ### 4. Verify
 
-- Page loads and shows "241 videos" in the header pill.
+- Page loads and shows "244 videos" in the header pill.
 - All 9 playlist chips are present with counts; clicking one filters the grid.
 - Typing in the search box filters by title.
 - A thumbnail loads and its link opens the right video on YouTube.
